@@ -6,6 +6,34 @@
       "status": "completed",
       "commit": "2d3584ce1541ebf5ae00ab6753355e7895a40843",
       "timestamp": "2026-12-21T09:56:12Z"
+    },
+    {
+      "task_id": "b505be5a-53b5-4f87-b4a7-ebf41e2abff8",
+      "title": "Модули в Python",
+      "status": "completed",
+      "commit": "044fe3fe2262360cc821fb7e1af3375a098065d4",
+      "timestamp": "2026-12-23T14:36:54Z"
+    },
+    {
+      "task_id": "224f9f01-d7bc-4a7e-8d2f-775b66f76c5f",
+      "title": "Делаем ошибки",
+      "status": "completed",
+      "commit": "8a562f81af016a7986e8baee4ccc7ad1c5189377",
+      "timestamp": "2026-12-23T14:39:16Z"
+    },
+    {
+      "task_id": "965793e6-286b-4305-ab54-163898db70e1",
+      "title": "Подготовка к практике",
+      "status": "completed",
+      "commit": "84cd32e77b7eeadb4cf33b39e70c45b53492dfc3",
+      "timestamp": "2026-12-23T14:45:24Z"
+    },
+    {
+      "task_id": "8fb1c888-b317-4f77-8c17-38e3ec9bfef6",
+      "title": "Практика по теме",
+      "status": "completed",
+      "commit": "84cd32e77b7eeadb4cf33b39e70c45b53492dfc3",
+      "timestamp": "2026-12-23T14:45:24Z"
     }
   ]
 }
