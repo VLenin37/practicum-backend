@@ -69,6 +69,41 @@
       "status": "completed",
       "commit": "466d507f3c7a766bd63419f889ba7c56b2e79472",
       "timestamp": "2026-12-23T14:54:58Z"
+    },
+    {
+      "task_id": "704a9ace-2eaf-42b0-8d1c-bed5dcc818a7",
+      "title": "Ветвление if…else",
+      "status": "completed",
+      "commit": "baa0add63ddceada07cf2f2e12bb90bb44039382",
+      "timestamp": "2026-12-23T15:08:52Z"
+    },
+    {
+      "task_id": "457bbc7a-f806-4232-a534-14da3f6c704a",
+      "title": "if…else: задача",
+      "status": "completed",
+      "commit": "baa0add63ddceada07cf2f2e12bb90bb44039382",
+      "timestamp": "2026-12-23T15:08:52Z"
+    },
+    {
+      "task_id": "dc05203e-a2aa-4380-9622-990d6424cbaa",
+      "title": "Логические операторы",
+      "status": "completed",
+      "commit": "baa0add63ddceada07cf2f2e12bb90bb44039382",
+      "timestamp": "2026-12-23T15:08:52Z"
+    },
+    {
+      "task_id": "8da4ac57-6bb7-4fb6-9f64-baa65e0cca4c",
+      "title": "Подготовка к практике",
+      "status": "completed",
+      "commit": "baa0add63ddceada07cf2f2e12bb90bb44039382",
+      "timestamp": "2026-12-23T15:08:52Z"
+    },
+    {
+      "task_id": "c22541d0-c952-44b8-bcc5-fdf31d985b1d",
+      "title": "Практика по теме (Ветвления)",
+      "status": "completed",
+      "commit": "baa0add63ddceada07cf2f2e12bb90bb44039382",
+      "timestamp": "2026-12-23T15:08:52Z"
     }
   ]
 }
