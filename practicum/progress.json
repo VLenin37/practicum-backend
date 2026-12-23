@@ -34,6 +34,41 @@
       "status": "completed",
       "commit": "84cd32e77b7eeadb4cf33b39e70c45b53492dfc3",
       "timestamp": "2026-12-23T14:45:24Z"
+    },
+    {
+      "task_id": "ebcbe1c5-660d-4b3f-a438-c7e4511ae6fc",
+      "title": "Числовые типы",
+      "status": "completed",
+      "commit": "466d507f3c7a766bd63419f889ba7c56b2e79472",
+      "timestamp": "2026-12-23T14:54:58Z"
+    },
+    {
+      "task_id": "c2e4fe52-5695-4278-8513-07c09ed86555",
+      "title": "Значение None",
+      "status": "completed",
+      "commit": "466d507f3c7a766bd63419f889ba7c56b2e79472",
+      "timestamp": "2026-12-23T14:54:58Z"
+    },
+    {
+      "task_id": "67521eb1-b446-4d06-887a-ff1cd2ae4858",
+      "title": "Логический тип данных и операторы сравнения",
+      "status": "completed",
+      "commit": "466d507f3c7a766bd63419f889ba7c56b2e79472",
+      "timestamp": "2026-12-23T14:54:58Z"
+    },
+    {
+      "task_id": "a714a2e4-2e4c-438a-8679-3c3a6ac48b59",
+      "title": "Подготовка к практике",
+      "status": "completed",
+      "commit": "466d507f3c7a766bd63419f889ba7c56b2e79472",
+      "timestamp": "2026-12-23T14:54:58Z"
+    },
+    {
+      "task_id": "025b593d-8eba-459a-8367-545126fe1185",
+      "title": "Практика по теме (Простые типы данных)",
+      "status": "completed",
+      "commit": "466d507f3c7a766bd63419f889ba7c56b2e79472",
+      "timestamp": "2026-12-23T14:54:58Z"
     }
   ]
 }
