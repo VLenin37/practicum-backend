@@ -1,3 +1,4 @@
+import os
 import pathlib
 import subprocess
 import sys
@@ -7,10 +8,14 @@ SOLUTION_DIR = pathlib.Path(__file__).resolve().parents[1] / "solution"
 
 
 def run_solution(filename):
+    env = os.environ.copy()
+    env["PYTHONIOENCODING"] = "utf-8"
     return subprocess.run(
         [sys.executable, str(SOLUTION_DIR / filename)],
         capture_output=True,
         text=True,
+        encoding="utf-8",
+        env=env,
     )
 
 
