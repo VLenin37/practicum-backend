@@ -447,6 +447,41 @@
       "status": "completed",
       "commit": "da857ce03a79a309c30ca7a9ef24d560078abb8c",
       "timestamp": "2026-12-27T14:55:47Z"
+    },
+    {
+      "task_id": "5bff49e5-301a-4881-aec4-312fa78e4854",
+      "title": "Оформление кода, линтеры и форматтеры",
+      "status": "completed",
+      "commit": "fa85091f2c43aa8e2b3dc784802998a149002dbf",
+      "timestamp": "2026-12-27T15:04:06Z"
+    },
+    {
+      "task_id": "2e6c3b86-0703-47e1-b06d-65d05fcd133d",
+      "title": "Урок про flake8",
+      "status": "completed",
+      "commit": "fa85091f2c43aa8e2b3dc784802998a149002dbf",
+      "timestamp": "2026-12-27T15:04:06Z"
+    },
+    {
+      "task_id": "c51db90c-176c-4a01-aab9-550b03a47529",
+      "title": "Аннотация типов",
+      "status": "completed",
+      "commit": "fa85091f2c43aa8e2b3dc784802998a149002dbf",
+      "timestamp": "2026-12-27T15:04:06Z"
+    },
+    {
+      "task_id": "c0cd64aa-f82b-4979-abe0-07dcde5d019d",
+      "title": "Аннотации типов: задача",
+      "status": "completed",
+      "commit": "fa85091f2c43aa8e2b3dc784802998a149002dbf",
+      "timestamp": "2026-12-27T15:04:06Z"
+    },
+    {
+      "task_id": "613b2454-be98-47c6-9047-b147a1cb8d57",
+      "title": "Практика по теме (Требования к коду)",
+      "status": "completed",
+      "commit": "fa85091f2c43aa8e2b3dc784802998a149002dbf",
+      "timestamp": "2026-12-27T15:04:06Z"
     }
   ]
 }
