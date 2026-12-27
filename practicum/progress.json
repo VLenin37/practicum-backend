@@ -223,6 +223,62 @@
       "status": "completed",
       "commit": "cb789070d352ebf9f1ab8a6cb8df8917bccda43c",
       "timestamp": "2026-12-27T10:24:31Z"
+    },
+    {
+      "task_id": "54153559-8092-4048-a1cd-2536936751d0",
+      "title": "Цикл for",
+      "status": "completed",
+      "commit": "b6f76d36e374e55fa90ffdffc255fde72122320b",
+      "timestamp": "2026-12-27T10:41:22Z"
+    },
+    {
+      "task_id": "cfc1a8f3-302f-4602-999f-0a11dcd87f98",
+      "title": "Цикл while",
+      "status": "completed",
+      "commit": "b6f76d36e374e55fa90ffdffc255fde72122320b",
+      "timestamp": "2026-12-27T10:41:22Z"
+    },
+    {
+      "task_id": "a0ccdb25-f72f-4174-ad21-62cccc6c7a50",
+      "title": "Управление циклами",
+      "status": "completed",
+      "commit": "b6f76d36e374e55fa90ffdffc255fde72122320b",
+      "timestamp": "2026-12-27T10:41:22Z"
+    },
+    {
+      "task_id": "95657d6a-28f6-4e56-a6e7-0d8183c5f091",
+      "title": "Списковые и словарные включения",
+      "status": "completed",
+      "commit": "b6f76d36e374e55fa90ffdffc255fde72122320b",
+      "timestamp": "2026-12-27T10:41:22Z"
+    },
+    {
+      "task_id": "75cbdbef-647c-4ced-b832-fc239c48a40a",
+      "title": "Списковые включения: сценарии использования на практике",
+      "status": "completed",
+      "commit": "b6f76d36e374e55fa90ffdffc255fde72122320b",
+      "timestamp": "2026-12-27T10:41:22Z"
+    },
+    {
+      "task_id": "15726781-1196-42aa-99c2-6120134f360f",
+      "title": "Подготовка к практике (итерации и циклы)",
+      "status": "completed",
+      "commit": "b6f76d36e374e55fa90ffdffc255fde72122320b",
+      "timestamp": "2026-12-27T10:41:22Z"
+    },
+    {
+      "task_id": "425fc0ec-9957-48db-bfea-9aaa428f5215",
+      "title": "Практика по теме (итерации и циклы)",
+      "status": "completed",
+      "commit": "b6f76d36e374e55fa90ffdffc255fde72122320b",
+      "timestamp": "2026-12-27T10:41:22Z"
+    },
+    {
+      "task_id": "f24abc04-ec3e-44e8-a8cd-4bed0647cb93",
+      "title": "Декомпозиция задач",
+      "status": "completed",
+      "commit": "b6f76d36e374e55fa90ffdffc255fde72122320b",
+      "timestamp": "2026-12-27T10:41:22Z"
     }
   ]
 }
