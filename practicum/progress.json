@@ -671,6 +671,55 @@
       "status": "completed",
       "commit": "13d9b92f5b504ba41c8f6b3ff6420e25f5e7529c",
       "timestamp": "2026-12-27T15:40:18Z"
+    },
+    {
+      "task_id": "21841e5a-fb61-478e-8101-0c6ce77dc93c",
+      "title": "Пространство имён и области видимости",
+      "status": "completed",
+      "commit": "94a56f9b5d24848644a066a27697e42c36bf0489",
+      "timestamp": "2026-12-27T15:50:33Z"
+    },
+    {
+      "task_id": "c2309346-b3f8-4620-a724-3d6c0d8f5fc7",
+      "title": "Итераторы и генераторы",
+      "status": "completed",
+      "commit": "94a56f9b5d24848644a066a27697e42c36bf0489",
+      "timestamp": "2026-12-27T15:50:33Z"
+    },
+    {
+      "task_id": "6cf0165b-a741-4ad9-af6b-b85f2a9b2bdb",
+      "title": "Lambda-функции",
+      "status": "completed",
+      "commit": "94a56f9b5d24848644a066a27697e42c36bf0489",
+      "timestamp": "2026-12-27T15:50:33Z"
+    },
+    {
+      "task_id": "5cfd858f-ae35-4aab-95db-b3a4dc214468",
+      "title": "Декораторы",
+      "status": "completed",
+      "commit": "94a56f9b5d24848644a066a27697e42c36bf0489",
+      "timestamp": "2026-12-27T15:50:33Z"
+    },
+    {
+      "task_id": "dbb04a20-c4d4-4a50-8e44-036afc3ce1c2",
+      "title": "Декораторы для методов класса",
+      "status": "completed",
+      "commit": "94a56f9b5d24848644a066a27697e42c36bf0489",
+      "timestamp": "2026-12-27T15:50:33Z"
+    },
+    {
+      "task_id": "6c48339b-1646-43ee-a2fe-19bbd16b62fe",
+      "title": "Видеолекция: декораторы",
+      "status": "completed",
+      "commit": "94a56f9b5d24848644a066a27697e42c36bf0489",
+      "timestamp": "2026-12-27T15:50:33Z"
+    },
+    {
+      "task_id": "2ff148a5-f147-4457-9452-814ef60a8e64",
+      "title": "Практика по теме (Расширенные возможности Python)",
+      "status": "completed",
+      "commit": "94a56f9b5d24848644a066a27697e42c36bf0489",
+      "timestamp": "2026-12-27T15:50:33Z"
     }
   ]
 }
