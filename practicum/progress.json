@@ -482,6 +482,41 @@
       "status": "completed",
       "commit": "fa85091f2c43aa8e2b3dc784802998a149002dbf",
       "timestamp": "2026-12-27T15:04:06Z"
+    },
+    {
+      "task_id": "31ccb146-e2b7-42ce-9ac8-9432065aaf6c",
+      "title": "Ошибки и баги",
+      "status": "completed",
+      "commit": "26c11ce471f0745c12914fb0decf5c979af157e8",
+      "timestamp": "2026-12-27T15:09:05Z"
+    },
+    {
+      "task_id": "528ec88c-0b6d-42f2-9e7b-72cecd3d6bd9",
+      "title": "Дебаггинг через VS Code",
+      "status": "completed",
+      "commit": "26c11ce471f0745c12914fb0decf5c979af157e8",
+      "timestamp": "2026-12-27T15:09:05Z"
+    },
+    {
+      "task_id": "0ecf5ea6-9b5b-451d-91d5-747af0b2afb8",
+      "title": "Видеолекция: отладка программ",
+      "status": "completed",
+      "commit": "26c11ce471f0745c12914fb0decf5c979af157e8",
+      "timestamp": "2026-12-27T15:09:05Z"
+    },
+    {
+      "task_id": "d97dd44e-1413-4aff-bec9-0a693b1f8b30",
+      "title": "Практика по теме (Отладка программ)",
+      "status": "completed",
+      "commit": "26c11ce471f0745c12914fb0decf5c979af157e8",
+      "timestamp": "2026-12-27T15:09:05Z"
+    },
+    {
+      "task_id": "c17a325d-4a46-432e-ad29-1301529c3edc",
+      "title": "Обратная связь (спринт 2)",
+      "status": "completed",
+      "commit": "26c11ce471f0745c12914fb0decf5c979af157e8",
+      "timestamp": "2026-12-27T15:09:05Z"
     }
   ]
 }
