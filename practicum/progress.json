@@ -566,6 +566,41 @@
       "status": "completed",
       "commit": "c3a6dbaf6cbb0e438c46bb5e0c6d4a38e69f8324",
       "timestamp": "2026-12-27T15:17:58Z"
+    },
+    {
+      "task_id": "c45893aa-f1a1-401b-9544-66df6bb0d5f7",
+      "title": "Принципы ООП",
+      "status": "completed",
+      "commit": "6d52444576b676e13f5df4a4e5d175595d279ebc",
+      "timestamp": "2026-12-27T15:25:33Z"
+    },
+    {
+      "task_id": "8a925774-5766-49ea-ab63-67ace050377f",
+      "title": "Наследование",
+      "status": "completed",
+      "commit": "6d52444576b676e13f5df4a4e5d175595d279ebc",
+      "timestamp": "2026-12-27T15:25:33Z"
+    },
+    {
+      "task_id": "a8f57669-190a-4772-aba6-696aafd6ecd1",
+      "title": "Полиморфизм",
+      "status": "completed",
+      "commit": "6d52444576b676e13f5df4a4e5d175595d279ebc",
+      "timestamp": "2026-12-27T15:25:33Z"
+    },
+    {
+      "task_id": "2180ff2b-0457-4e14-8c0c-4a858cb312b0",
+      "title": "Инкапсуляция",
+      "status": "completed",
+      "commit": "6d52444576b676e13f5df4a4e5d175595d279ebc",
+      "timestamp": "2026-12-27T15:25:33Z"
+    },
+    {
+      "task_id": "6a603ee8-63e8-4bce-92ec-077e091c8dc5",
+      "title": "Практика по теме (Знакомство с ООП)",
+      "status": "completed",
+      "commit": "6d52444576b676e13f5df4a4e5d175595d279ebc",
+      "timestamp": "2026-12-27T15:25:33Z"
     }
   ]
 }
