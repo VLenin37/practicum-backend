@@ -286,6 +286,55 @@
       "status": "completed",
       "commit": "39f73159b27d374cedd5c45cfd2540d910a71103",
       "timestamp": "2026-12-27T14:27:25Z"
+    },
+    {
+      "task_id": "230f1d16-dbb0-408c-a886-797bf4faee86",
+      "title": "Работаем в командной строке",
+      "status": "completed",
+      "commit": "bb044e5f4f46be3fc25aaee5121e0aed9ea0fb54",
+      "timestamp": "2026-12-27T14:36:41Z"
+    },
+    {
+      "task_id": "0ad69d3f-25d6-4997-bf80-93722e228e5f",
+      "title": "Установка интерпретатора Python",
+      "status": "completed",
+      "commit": "bb044e5f4f46be3fc25aaee5121e0aed9ea0fb54",
+      "timestamp": "2026-12-27T14:36:41Z"
+    },
+    {
+      "task_id": "7add3a69-575a-4068-a5cd-3ac706d2ce38",
+      "title": "Выбор и настройка редактора кода",
+      "status": "completed",
+      "commit": "bb044e5f4f46be3fc25aaee5121e0aed9ea0fb54",
+      "timestamp": "2026-12-27T14:36:41Z"
+    },
+    {
+      "task_id": "6176f1ef-fdde-46fb-a137-fd875ac88ad7",
+      "title": "Виртуальное окружение",
+      "status": "completed",
+      "commit": "bb044e5f4f46be3fc25aaee5121e0aed9ea0fb54",
+      "timestamp": "2026-12-27T14:36:41Z"
+    },
+    {
+      "task_id": "a1a3b8d1-6322-44bf-9ccb-49a47faae8a6",
+      "title": "pip, модули и виртуальное окружение",
+      "status": "completed",
+      "commit": "bb044e5f4f46be3fc25aaee5121e0aed9ea0fb54",
+      "timestamp": "2026-12-27T14:36:41Z"
+    },
+    {
+      "task_id": "7a654ddf-5e22-4ffd-804e-351fc45b023a",
+      "title": "Видеолекция: работа в виртуальном окружении",
+      "status": "completed",
+      "commit": "bb044e5f4f46be3fc25aaee5121e0aed9ea0fb54",
+      "timestamp": "2026-12-27T14:36:41Z"
+    },
+    {
+      "task_id": "d4d27a2e-432c-4449-94e4-409b413c2c83",
+      "title": "Практика по теме (Настройка рабочего окружения)",
+      "status": "completed",
+      "commit": "bb044e5f4f46be3fc25aaee5121e0aed9ea0fb54",
+      "timestamp": "2026-12-27T14:36:41Z"
     }
   ]
 }
