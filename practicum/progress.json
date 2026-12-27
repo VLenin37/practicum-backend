@@ -720,6 +720,34 @@
       "status": "completed",
       "commit": "94a56f9b5d24848644a066a27697e42c36bf0489",
       "timestamp": "2026-12-27T15:50:33Z"
+    },
+    {
+      "task_id": "f5de212d-7225-44f7-9532-12dc081b92af",
+      "title": "Подготовка проекта к автотестам",
+      "status": "completed",
+      "commit": "81b051f4abbb5f4445373f7cb0221be00af1dc1b",
+      "timestamp": "2026-12-27T16:04:39Z"
+    },
+    {
+      "task_id": "c28fd7c2-c096-40b7-828b-208c3a470b17",
+      "title": "Проверка проекта автотестами",
+      "status": "completed",
+      "commit": "81b051f4abbb5f4445373f7cb0221be00af1dc1b",
+      "timestamp": "2026-12-27T16:04:39Z"
+    },
+    {
+      "task_id": "39250e3d-9347-44bb-94b4-b47893eafe90",
+      "title": "Проект. Игра «Изгиб Питона»",
+      "status": "completed",
+      "commit": "81b051f4abbb5f4445373f7cb0221be00af1dc1b",
+      "timestamp": "2026-12-27T16:04:39Z"
+    },
+    {
+      "task_id": "dfbe3414-c22c-4152-9b7c-ffbec1c353a7",
+      "title": "Обратная связь (спринт 3)",
+      "status": "completed",
+      "commit": "81b051f4abbb5f4445373f7cb0221be00af1dc1b",
+      "timestamp": "2026-12-27T16:04:39Z"
     }
   ]
 }
