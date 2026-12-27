@@ -370,6 +370,83 @@
       "status": "completed",
       "commit": "8eddb6db3d0c992c48afaf37d2627b6f0a42366d",
       "timestamp": "2026-12-27T14:41:45Z"
+    },
+    {
+      "task_id": "23ec90df-d112-4040-9152-5f5e78b08f67",
+      "title": "Знакомство с Git и GitHub",
+      "status": "completed",
+      "commit": "da857ce03a79a309c30ca7a9ef24d560078abb8c",
+      "timestamp": "2026-12-27T14:55:47Z"
+    },
+    {
+      "task_id": "7f7f2b4b-99c5-406c-87e3-5dcbf1019b65",
+      "title": "Настройка Git",
+      "status": "completed",
+      "commit": "da857ce03a79a309c30ca7a9ef24d560078abb8c",
+      "timestamp": "2026-12-27T14:55:47Z"
+    },
+    {
+      "task_id": "7f68a9e2-dec8-43a1-a390-1490a3bf3c04",
+      "title": "Настройка GitHub",
+      "status": "completed",
+      "commit": "da857ce03a79a309c30ca7a9ef24d560078abb8c",
+      "timestamp": "2026-12-27T14:55:47Z"
+    },
+    {
+      "task_id": "6bbbed21-5ca5-4d8a-8203-d22bced83bcd",
+      "title": "Создание и клонирование репозиториев",
+      "status": "completed",
+      "commit": "da857ce03a79a309c30ca7a9ef24d560078abb8c",
+      "timestamp": "2026-12-27T14:55:47Z"
+    },
+    {
+      "task_id": "1e6377e3-17a7-4e37-ac92-94e476004e8a",
+      "title": "Отслеживание файлов проекта",
+      "status": "completed",
+      "commit": "da857ce03a79a309c30ca7a9ef24d560078abb8c",
+      "timestamp": "2026-12-27T14:55:47Z"
+    },
+    {
+      "task_id": "67e6f2f4-eb7b-4aff-b3ff-4d6094ebf3bc",
+      "title": "Игнорирование отслеживания файлов проектов",
+      "status": "completed",
+      "commit": "da857ce03a79a309c30ca7a9ef24d560078abb8c",
+      "timestamp": "2026-12-27T14:55:47Z"
+    },
+    {
+      "task_id": "b1412355-0900-44fb-92cb-774dd47f37c4",
+      "title": "Работаем с Git",
+      "status": "completed",
+      "commit": "da857ce03a79a309c30ca7a9ef24d560078abb8c",
+      "timestamp": "2026-12-27T14:55:47Z"
+    },
+    {
+      "task_id": "2d421ff2-c01a-4f5b-957f-eb3c15816b05",
+      "title": "История изменения кода",
+      "status": "completed",
+      "commit": "da857ce03a79a309c30ca7a9ef24d560078abb8c",
+      "timestamp": "2026-12-27T14:55:47Z"
+    },
+    {
+      "task_id": "ec48ba2b-7cc0-42d8-9496-aed7391c0267",
+      "title": "Работа с Git через интерфейс VS Code",
+      "status": "completed",
+      "commit": "da857ce03a79a309c30ca7a9ef24d560078abb8c",
+      "timestamp": "2026-12-27T14:55:47Z"
+    },
+    {
+      "task_id": "e61168a9-919f-49a1-ad35-0858b35e5592",
+      "title": "Видеолекция: работа с Git и GitHub",
+      "status": "completed",
+      "commit": "da857ce03a79a309c30ca7a9ef24d560078abb8c",
+      "timestamp": "2026-12-27T14:55:47Z"
+    },
+    {
+      "task_id": "cfee10f0-957e-4b98-9311-1908bcb5585f",
+      "title": "Практика по теме (Система контроля и управления версиями)",
+      "status": "completed",
+      "commit": "da857ce03a79a309c30ca7a9ef24d560078abb8c",
+      "timestamp": "2026-12-27T14:55:47Z"
     }
   ]
 }
