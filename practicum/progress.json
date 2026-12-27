@@ -335,6 +335,41 @@
       "status": "completed",
       "commit": "bb044e5f4f46be3fc25aaee5121e0aed9ea0fb54",
       "timestamp": "2026-12-27T14:36:41Z"
+    },
+    {
+      "task_id": "8e0fd694-618c-4bac-b20c-3d135cbd3f25",
+      "title": "Pytest: что это за зверь такой",
+      "status": "completed",
+      "commit": "8eddb6db3d0c992c48afaf37d2627b6f0a42366d",
+      "timestamp": "2026-12-27T14:41:45Z"
+    },
+    {
+      "task_id": "52f60faf-2e95-4dfc-a992-1142b4130ddd",
+      "title": "Настройка проекта и запуск первых тестов",
+      "status": "completed",
+      "commit": "8eddb6db3d0c992c48afaf37d2627b6f0a42366d",
+      "timestamp": "2026-12-27T14:41:45Z"
+    },
+    {
+      "task_id": "e0c90d48-440e-4a17-ab65-e25ad1072ce4",
+      "title": "Маркировки тестов",
+      "status": "completed",
+      "commit": "8eddb6db3d0c992c48afaf37d2627b6f0a42366d",
+      "timestamp": "2026-12-27T14:41:45Z"
+    },
+    {
+      "task_id": "427d9d15-3c08-45cc-aa84-97cf615bcffa",
+      "title": "Параметризация тестов",
+      "status": "completed",
+      "commit": "8eddb6db3d0c992c48afaf37d2627b6f0a42366d",
+      "timestamp": "2026-12-27T14:41:45Z"
+    },
+    {
+      "task_id": "ec1d87d2-5f4e-4c7b-9aea-4f331ebfff31",
+      "title": "Фикстуры и чем они полезны",
+      "status": "completed",
+      "commit": "8eddb6db3d0c992c48afaf37d2627b6f0a42366d",
+      "timestamp": "2026-12-27T14:41:45Z"
     }
   ]
 }
