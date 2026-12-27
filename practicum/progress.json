@@ -776,6 +776,34 @@
       "status": "completed",
       "commit": "31b8c68c663837b3b0030773e2a654cf3a2f68cf",
       "timestamp": "2026-12-27T16:10:07Z"
+    },
+    {
+      "task_id": "42da518b-bf5f-4394-9097-e6b3386603f2",
+      "title": "Протокол HTTP: стандарт для запросов и ответов",
+      "status": "completed",
+      "commit": "ba1d9a5ec4a42b684bc99b9e03eb832828964244",
+      "timestamp": "2026-12-27T16:30:02Z"
+    },
+    {
+      "task_id": "ce2b8522-b7ae-408f-8052-982d745e2fde",
+      "title": "Планирование адресов и конвертеры путей",
+      "status": "completed",
+      "commit": "ba1d9a5ec4a42b684bc99b9e03eb832828964244",
+      "timestamp": "2026-12-27T16:30:02Z"
+    },
+    {
+      "task_id": "776fba9a-3e2b-454a-bb23-30e149cd62bb",
+      "title": "Распределение адресов по приложениям",
+      "status": "completed",
+      "commit": "ba1d9a5ec4a42b684bc99b9e03eb832828964244",
+      "timestamp": "2026-12-27T16:30:02Z"
+    },
+    {
+      "task_id": "23942226-6a52-4686-aaaf-1b365f6a351c",
+      "title": "View-функции: от запроса до ответа",
+      "status": "completed",
+      "commit": "ba1d9a5ec4a42b684bc99b9e03eb832828964244",
+      "timestamp": "2026-12-27T16:30:02Z"
     }
   ]
 }
