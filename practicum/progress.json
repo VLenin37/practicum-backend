@@ -104,6 +104,41 @@
       "status": "completed",
       "commit": "baa0add63ddceada07cf2f2e12bb90bb44039382",
       "timestamp": "2026-12-23T15:08:52Z"
+    },
+    {
+      "task_id": "72612103-d915-4803-9f14-920bdb2be726",
+      "title": "Модуль decimal — когда точность важна",
+      "status": "completed",
+      "commit": "3e28ffb7e696604fb8b5cef1e39bcd60a1aaf05b",
+      "timestamp": "2026-12-27T09:55:46Z"
+    },
+    {
+      "task_id": "69fa6375-bb09-43f2-8255-1fc3de686642",
+      "title": "Дата и время: ещё один тип данных",
+      "status": "completed",
+      "commit": "3e28ffb7e696604fb8b5cef1e39bcd60a1aaf05b",
+      "timestamp": "2026-12-27T09:55:46Z"
+    },
+    {
+      "task_id": "be270139-8e76-425b-82a6-07bf68bbc05f",
+      "title": "Копирование объектов в Python",
+      "status": "completed",
+      "commit": "3e28ffb7e696604fb8b5cef1e39bcd60a1aaf05b",
+      "timestamp": "2026-12-27T09:55:46Z"
+    },
+    {
+      "task_id": "2a038dc5-7471-479a-8d11-d2c07f905075",
+      "title": "Подготовка к практике",
+      "status": "completed",
+      "commit": "3e28ffb7e696604fb8b5cef1e39bcd60a1aaf05b",
+      "timestamp": "2026-12-27T09:55:46Z"
+    },
+    {
+      "task_id": "9679d933-4294-422a-9421-fd032bef8796",
+      "title": "Практика по теме (Импортируемые типы данных)",
+      "status": "completed",
+      "commit": "3e28ffb7e696604fb8b5cef1e39bcd60a1aaf05b",
+      "timestamp": "2026-12-27T09:55:46Z"
     }
   ]
 }
