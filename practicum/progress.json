@@ -517,6 +517,55 @@
       "status": "completed",
       "commit": "26c11ce471f0745c12914fb0decf5c979af157e8",
       "timestamp": "2026-12-27T15:09:05Z"
+    },
+    {
+      "task_id": "89a2a031-e7b9-4c66-93d7-d68b9f7a9f13",
+      "title": "Введение. ООП",
+      "status": "completed",
+      "commit": "c3a6dbaf6cbb0e438c46bb5e0c6d4a38e69f8324",
+      "timestamp": "2026-12-27T15:17:58Z"
+    },
+    {
+      "task_id": "2fc4a472-82cd-49f7-b2a8-3d378b56f083",
+      "title": "Классы и объекты в Python",
+      "status": "completed",
+      "commit": "c3a6dbaf6cbb0e438c46bb5e0c6d4a38e69f8324",
+      "timestamp": "2026-12-27T15:17:58Z"
+    },
+    {
+      "task_id": "7768c637-6363-4c96-ae57-0ea135d8d9ec",
+      "title": "Собственные классы и объекты",
+      "status": "completed",
+      "commit": "c3a6dbaf6cbb0e438c46bb5e0c6d4a38e69f8324",
+      "timestamp": "2026-12-27T15:17:58Z"
+    },
+    {
+      "task_id": "b59d84ca-4782-4809-b933-79b08e5200cf",
+      "title": "Атрибуты класса и объекта",
+      "status": "completed",
+      "commit": "c3a6dbaf6cbb0e438c46bb5e0c6d4a38e69f8324",
+      "timestamp": "2026-12-27T15:17:58Z"
+    },
+    {
+      "task_id": "52ecabc1-16c3-4169-81dd-b1700b97297d",
+      "title": "Методы объекта",
+      "status": "completed",
+      "commit": "c3a6dbaf6cbb0e438c46bb5e0c6d4a38e69f8324",
+      "timestamp": "2026-12-27T15:17:58Z"
+    },
+    {
+      "task_id": "3a75fdc4-3276-49ad-8830-c19cdfdc9b4d",
+      "title": "Магический метод __str__",
+      "status": "completed",
+      "commit": "c3a6dbaf6cbb0e438c46bb5e0c6d4a38e69f8324",
+      "timestamp": "2026-12-27T15:17:58Z"
+    },
+    {
+      "task_id": "fdd304ab-93f5-4bde-b418-3983455ad944",
+      "title": "Практика по теме (Объекты и классы)",
+      "status": "completed",
+      "commit": "c3a6dbaf6cbb0e438c46bb5e0c6d4a38e69f8324",
+      "timestamp": "2026-12-27T15:17:58Z"
     }
   ]
 }
