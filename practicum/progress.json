@@ -279,6 +279,13 @@
       "status": "completed",
       "commit": "b6f76d36e374e55fa90ffdffc255fde72122320b",
       "timestamp": "2026-12-27T10:41:22Z"
+    },
+    {
+      "task_id": "e51bce41-00bd-4b5a-9b9c-9f57b11b1347",
+      "title": "Финальный проект спринта: приложение «Холодильник»",
+      "status": "completed",
+      "commit": "39f73159b27d374cedd5c45cfd2540d910a71103",
+      "timestamp": "2026-12-27T14:27:25Z"
     }
   ]
 }
