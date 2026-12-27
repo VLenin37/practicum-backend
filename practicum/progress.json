@@ -139,6 +139,90 @@
       "status": "completed",
       "commit": "3e28ffb7e696604fb8b5cef1e39bcd60a1aaf05b",
       "timestamp": "2026-12-27T09:55:46Z"
+    },
+    {
+      "task_id": "bbe9e610-c0c5-43e1-b318-2fa3a8036b76",
+      "title": "Коллекции в Python",
+      "status": "completed",
+      "commit": "cb789070d352ebf9f1ab8a6cb8df8917bccda43c",
+      "timestamp": "2026-12-27T10:24:31Z"
+    },
+    {
+      "task_id": "ad8aab7e-e66e-46cd-b084-2ff7b5e4c569",
+      "title": "Последовательности: список",
+      "status": "completed",
+      "commit": "cb789070d352ebf9f1ab8a6cb8df8917bccda43c",
+      "timestamp": "2026-12-27T10:24:31Z"
+    },
+    {
+      "task_id": "e7c7b342-3fcb-4ebf-b108-5de06502dbf8",
+      "title": "Последовательности: кортеж",
+      "status": "completed",
+      "commit": "cb789070d352ebf9f1ab8a6cb8df8917bccda43c",
+      "timestamp": "2026-12-27T10:24:31Z"
+    },
+    {
+      "task_id": "ec2dbb41-de1a-4e30-9824-ee9a7c0037fb",
+      "title": "Как работает память компьютера",
+      "status": "completed",
+      "commit": "cb789070d352ebf9f1ab8a6cb8df8917bccda43c",
+      "timestamp": "2026-12-27T10:24:31Z"
+    },
+    {
+      "task_id": "409263f6-c70e-4617-b5c2-c1bef572350f",
+      "title": "Последовательности: строки",
+      "status": "completed",
+      "commit": "cb789070d352ebf9f1ab8a6cb8df8917bccda43c",
+      "timestamp": "2026-12-27T10:24:31Z"
+    },
+    {
+      "task_id": "97ecf953-6a89-42a8-bcc6-a57e091261db",
+      "title": "Последовательности: диапазон",
+      "status": "completed",
+      "commit": "cb789070d352ebf9f1ab8a6cb8df8917bccda43c",
+      "timestamp": "2026-12-27T10:24:31Z"
+    },
+    {
+      "task_id": "38c42655-90c4-4cf1-9137-a5dde75a5c0d",
+      "title": "Работа с последовательностями",
+      "status": "completed",
+      "commit": "cb789070d352ebf9f1ab8a6cb8df8917bccda43c",
+      "timestamp": "2026-12-27T10:24:31Z"
+    },
+    {
+      "task_id": "49186dcd-df6d-4c68-9204-f0d78eafd1aa",
+      "title": "Словарь",
+      "status": "completed",
+      "commit": "cb789070d352ebf9f1ab8a6cb8df8917bccda43c",
+      "timestamp": "2026-12-27T10:24:31Z"
+    },
+    {
+      "task_id": "3d696eb5-c1e9-4640-b376-a19afa177d72",
+      "title": "Работа со словарями",
+      "status": "completed",
+      "commit": "cb789070d352ebf9f1ab8a6cb8df8917bccda43c",
+      "timestamp": "2026-12-27T10:24:31Z"
+    },
+    {
+      "task_id": "40fbd117-be36-475f-b58e-dc0770d77905",
+      "title": "Неупорядоченные коллекции: множество",
+      "status": "completed",
+      "commit": "cb789070d352ebf9f1ab8a6cb8df8917bccda43c",
+      "timestamp": "2026-12-27T10:24:31Z"
+    },
+    {
+      "task_id": "e08d4aaf-a794-46e8-9750-8fdebcbb99ed",
+      "title": "Подготовка к практике",
+      "status": "completed",
+      "commit": "cb789070d352ebf9f1ab8a6cb8df8917bccda43c",
+      "timestamp": "2026-12-27T10:24:31Z"
+    },
+    {
+      "task_id": "674be2a4-fdb7-4b86-aa36-59e75fbfe9cb",
+      "title": "Практика по теме (коллекции)",
+      "status": "completed",
+      "commit": "cb789070d352ebf9f1ab8a6cb8df8917bccda43c",
+      "timestamp": "2026-12-27T10:24:31Z"
     }
   ]
 }
